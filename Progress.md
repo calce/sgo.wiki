@@ -2,8 +2,8 @@
 
 |                   | List | Retrieve | Delete | Update | Upload | Tests |
 |-------------------|:----:|:--------:|:------:|:------:|:------:|:-----:|
-| Payments          |  ✔   |    ✔     |        |        |        |![](http://bar.calce.co/75 "75%")|
-| Settlements       |  ✔   |    ✔     |        |        |        |![](http://bar.calce.co/75 "75%") |
+| Payments          |  ✔   |    ✔     |        |        |        |![](http://bar.calce.co/0 "65%")|
+| Settlements       |      |          |        |        |        |![](http://bar.calce.co/0 "0%" |
 | Refunds           |      |          |        |        |        |![](http://bar.calce.co/0)|
 | Orders            |      |          |        |        |        |![](http://bar.calce.co/0)|
 | Merchant          |      |          |        |        |        |![](http://bar.calce.co/0)|
